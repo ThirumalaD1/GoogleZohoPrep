@@ -23,6 +23,14 @@ public static void main(String[] args) {
 	System.out.println(ag);
 	System.out.println(ah);
 	
+	/*Difference between primitive and non primitive datatypes
+	 * in primitive data types u can only assign one value to the one variable 
+	 * In non primitive data type u can assign multiple values to the single variable. ex in string we can add multiple characters to one String variable 
+	 * And Primitive datatypes are the keywords but non primitive datatypes are the pre defined classes
+	 * Non primitive datatypes start with small letters and non primitive data types starts with caps and both colors are different in the eclipse
+	 */
+	
+	
 	
 	
 	
